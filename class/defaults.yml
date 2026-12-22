@@ -43,15 +43,15 @@ parameters:
       vault_agent:
         registry: docker.io
         repository: hashicorp/vault
-        tag: '2.2.1'
+        tag: '2.2.3'
       argocd:
         registry: quay.io
         repository: argoproj/argocd
-        tag: v3.5.7
+        tag: v3.5.13
       redis:
         registry: docker.io
         repository: library/redis
-        tag: '8.10.3'
+        tag: '8.10.5'
       argocd_applicationset:
         registry: quay.io
         repository: argoproj/argocd-applicationset

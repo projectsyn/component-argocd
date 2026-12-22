@@ -37,7 +37,7 @@ spec:
       gitlab-dev.syn.tools ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKtv4stHQjApa7wkgvgo4dB52qLzI/zN2Us+89cQXXm0
   redis:
     image: docker.io/library/redis
-    version: 8.10.3
+    version: 8.10.5
   repo:
     env:
       - name: HOME
@@ -85,7 +85,7 @@ spec:
             value: 'true'
           - name: VAULT_ADDR
             value: test.syn.tools
-        image: mymirror.io/vault:2.2.1
+        image: mymirror.io/vault:2.2.3
         imagePullPolicy: IfNotPresent
         name: vault-agent
         ports: []
@@ -100,7 +100,7 @@ spec:
             name: vault-config
           - mountPath: /home/vault/
             name: vault-token
-    version: v3.5.7
+    version: v3.5.13
     volumeMounts:
       - mountPath: /home/argocd/
         name: vault-token
@@ -258,4 +258,4 @@ spec:
     insecure: true
     logFormat: text
     logLevel: info
-  version: v3.5.7
+  version: v3.5.13

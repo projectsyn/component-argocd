@@ -47,7 +47,7 @@ spec:
       requests:
         cpu: 10m
         memory: 16Mi
-    version: 8.10.3
+    version: 8.10.5
   repo:
     env:
       - name: HOME
@@ -101,7 +101,7 @@ spec:
             value: 'true'
           - name: VAULT_ADDR
             value: test.syn.tools
-        image: docker.io/hashicorp/vault:2.2.1
+        image: docker.io/hashicorp/vault:2.2.3
         imagePullPolicy: IfNotPresent
         name: vault-agent
         ports: []
@@ -121,7 +121,7 @@ spec:
             name: vault-config
           - mountPath: /home/vault/
             name: vault-token
-    version: v3.5.7
+    version: v3.5.13
     volumeMounts:
       - mountPath: /home/argocd/
         name: vault-token
@@ -277,4 +277,4 @@ spec:
       requests:
         cpu: 10m
         memory: 32Mi
-  version: v3.5.7
+  version: v3.5.13
